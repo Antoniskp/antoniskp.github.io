@@ -1,0 +1,56 @@
+.calendar {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: clamp(52px, 8vw, 108px) 6%;
+}
+
+.calendar .eyebrow { margin-bottom: 18px; }
+.calendar h1 { font-size: clamp(42px, 8vw, 84px); }
+.calendar-intro { max-width: 55ch; color: var(--muted); }
+
+.calendar-actions,
+.calendar-months {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+}
+
+.calendar-months {
+  margin-top: 40px;
+  padding: 18px 0;
+  border-block: 1px solid var(--line);
+}
+
+.calendar-months .text-link,
+.calendar-actions .text-link { font-size: 14px; }
+
+.calendar-key {
+  margin: 15px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.calendar-month { margin-top: 44px; }
+.calendar-month h2 { margin: 0 0 14px; font-size: clamp(26px, 4vw, 38px); }
+
+.calendar table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: clamp(11px, 1.8vw, 15px);
+  font-variant-numeric: tabular-nums;
+}
+
+.calendar th,
+.calendar td {
+  padding: 9px clamp(4px, 1.8vw, 16px);
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+
+.calendar thead { background: #e9ece6; }
+.calendar tbody td { white-space: nowrap; }
+.calendar tbody tr:nth-child(even) { background: #efefe9; }
+.calendar td.peak { background: #e6edce; font-weight: 700; }
+.calendar sup { margin-left: 2px; font-size: .75em; }
+.calendar-source { margin-top: 30px; }
