@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Logged catches from the Ithaka Fishing Journal and daily fishing and boat squid windows from December 3, 2026 to January 31, 2027.">
-  <meta name="theme-color" content="#f6f5f1">
+  <meta name="theme-color" content="#f5f6ef">
   <title>Ithaka Fishing Calendar — Antonis Panagiotopoulos</title>
   <link rel="icon" href="../img/logoweb.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,126 +15,158 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
+  <header class="site-header calendar-header" id="top">
     <a class="brand" href="../" aria-label="Antonis Panagiotopoulos home"><img src="../img/logoweb.png" alt="" width="42" height="42"><span>ANTONIS<span class="brand-dot">.</span></span></a>
     <a class="text-link" href="../"><span aria-hidden="true">←</span> Back to home</a>
   </header>
 
   <main class="calendar" id="main">
-    <p class="eyebrow">VATHY, ITHAKA · DEC 3, 2026–JAN 31, 2027</p>
-    <h1>Ithaka fishing <em>calendar</em></h1>
-    <p class="calendar-intro">Daily fishing windows based on the Sun and Moon, plus the 30-minute window around sunset for squid jigging from a boat. All times are local to Ithaka (UTC+2).</p>
-    <div class="calendar-actions">
-      <a class="button button-dark" href="ithaka-fishing.ics" download>Download fishing calendar (.ics) <span aria-hidden="true">↓</span></a>
-      <a class="text-link" href="ithaka-boat-squid.ics" download>Download boat squid calendar (.ics) <span aria-hidden="true">↓</span></a>
+    <section class="calendar-hero" aria-labelledby="calendar-title">
+      <div class="calendar-hero-copy">
+        <p class="eyebrow">VATHY, ITHAKA <span aria-hidden="true">·</span> IONIAN SEA</p>
+        <h1 id="calendar-title">Ithaka fishing <em>calendar</em></h1>
+        <p class="calendar-intro">Fishing windows based on the Sun and Moon, with a half-hour around sunset for boat squid jigging.</p>
+        <p class="calendar-season">Dec 3, 2026 – Jan 31, 2027</p>
+        <nav class="calendar-actions" aria-label="On this page">
+          <a class="calendar-primary" href="#daily-windows">Daily fishing times <span aria-hidden="true">↓</span></a>
+          <a class="calendar-hero-link" href="#logged-catches">Logged catches <span aria-hidden="true">↓</span></a>
+        </nav>
+      </div>
+      <figure class="calendar-photo">
+        <img src="vathy-harbor.jpg" alt="Boats in Vathy harbour below Ithaka’s wooded hills" width="900" height="600" fetchpriority="high">
+        <figcaption>Vathy harbour <span aria-hidden="true">·</span> Ithaka</figcaption>
+      </figure>
+    </section>
+
+    <div class="calendar-overview">
+      <section class="calendar-panel calendar-log" aria-labelledby="logged-catches">
+        <div class="calendar-panel-heading">
+          <h2 id="logged-catches">Logged catches</h2>
+          <p>14 squid landed across 3 outings <span aria-hidden="true">·</span> November 11–12, 2026</p>
+        </div>
+        <table aria-labelledby="logged-catches">
+          <thead>
+            <tr><th scope="col">Date</th><th scope="col">Local time</th><th scope="col">Species</th><th scope="col">Landed</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row"><time datetime="2026-11-11">Nov 11</time></th><td>17:00–18:00</td><td>None</td><td>0</td></tr>
+            <tr><th scope="row"><time datetime="2026-11-11">Nov 11</time></th><td>18:00–21:00</td><td>Squid</td><td>6</td></tr>
+            <tr><th scope="row"><time datetime="2026-11-12">Nov 12</time></th><td>Unrecorded</td><td>Squid</td><td>8</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="calendar-panel calendar-downloads" aria-labelledby="calendar-downloads">
+        <h2 id="calendar-downloads">Add to your calendar</h2>
+        <p>Import the daily windows into your calendar app.</p>
+        <a class="calendar-download" href="ithaka-fishing.ics" download><span>Fishing windows <small>.ics</small></span><span aria-hidden="true">↓</span></a>
+        <a class="calendar-download" href="ithaka-boat-squid.ics" download><span>Boat squid windows <small>.ics</small></span><span aria-hidden="true">↓</span></a>
+      </section>
     </div>
 
-    <nav class="calendar-months" aria-label="Jump to section">
-      <a class="text-link" href="#logged-catches">Logged catches <span aria-hidden="true">↓</span></a>
-      <a class="text-link" href="#december">December 2026 <span aria-hidden="true">↓</span></a>
-      <a class="text-link" href="#january">January 2027 <span aria-hidden="true">↓</span></a>
-    </nav>
+    <section class="calendar-forecast" aria-labelledby="daily-windows">
+      <div class="calendar-forecast-heading">
+        <div>
+          <h2 id="daily-windows">Daily fishing windows</h2>
+          <p>All times are local to Ithaka (UTC+2).</p>
+        </div>
+        <nav class="calendar-months" aria-label="Jump to month">
+          <a href="#december">December 2026</a>
+          <a href="#january">January 2027</a>
+        </nav>
+      </div>
+      <p class="calendar-key" id="calendar-key"><span aria-hidden="true">★</span> A star marks a close Sun–Moon alignment. +1 means the window ends the following day.</p>
 
-    <section class="calendar-month" aria-labelledby="logged-catches">
-      <h2 id="logged-catches">Logged catches</h2>
-      <p class="calendar-intro">14 squid landed across 3 outings in the November 11–12, 2026 journal snapshot.</p>
-      <table aria-labelledby="logged-catches">
-        <thead>
-          <tr><th scope="col">Date</th><th scope="col">Local time</th><th scope="col">Species landed</th><th scope="col">Landed</th></tr>
-        </thead>
-        <tbody>
-          <tr><th scope="row"><time datetime="2026-11-11">Nov 11</time></th><td>17:00–18:00</td><td>None</td><td>0</td></tr>
-          <tr><th scope="row"><time datetime="2026-11-11">Nov 11</time></th><td>18:00–21:00</td><td>Squid</td><td>6</td></tr>
-          <tr><th scope="row"><time datetime="2026-11-12">Nov 12</time></th><td>Unrecorded</td><td>Squid</td><td>8</td></tr>
-        </tbody>
-      </table>
+      <div class="calendar-month-grid">
+        <section class="calendar-panel calendar-month" aria-labelledby="december">
+          <h3 id="december">December <span>2026</span></h3>
+          <table aria-labelledby="december" aria-describedby="calendar-key">
+            <thead>
+              <tr><th scope="col">Date</th><th scope="col">Best fishing</th><th scope="col">Backup</th><th scope="col">Boat squid</th></tr>
+            </thead>
+            <tbody>
+                <tr><th scope="row"><time datetime="2026-12-03">Thu 3</time></th><td>01:05–03:05</td><td>06:35–08:35</td><td>17:00–17:30</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-04">Fri 4</time></th><td>02:10–04:10</td><td>06:40–08:40</td><td>17:00–17:30</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-05">Sat 5</time></th><td>03:10–05:10</td><td>06:40–08:40</td><td>17:00–17:30</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-06">Sun 6</time></th><td>04:15–06:15</td><td>06:40–08:40</td><td>17:00–17:30</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-07">Mon 7</time></th><td>05:20–07:20</td><td>16:15–18:15</td><td>17:00–17:30</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-08">Tue 8</time></th><td>06:20–08:20</td><td>16:15–18:15</td><td>17:00–17:30</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-09">Wed 9</time></th><td>07:15–09:15</td><td>16:15–18:15</td><td>17:00–17:30</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-10">Thu 10</time></th><td>08:05–10:05</td><td>16:15–18:15</td><td>17:00–17:30</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-11">Fri 11</time></th><td>08:50–10:50</td><td>06:45–08:45</td><td>17:00–17:30</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-12">Sat 12</time></th><td>09:25–11:25</td><td>06:45–08:45</td><td>17:00–17:30</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-13">Sun 13</time></th><td>10:00–12:00</td><td>06:45–08:45</td><td>17:00–17:30</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-14">Mon 14</time></th><td>10:25–12:25</td><td>06:45–08:45</td><td>17:00–17:30</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-15">Tue 15</time></th><td>10:50–12:50</td><td>06:45–08:45</td><td>17:05–17:35</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-16">Wed 16</time></th><td>11:10–13:10</td><td>06:50–08:50</td><td>17:05–17:35</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-17">Thu 17</time></th><td>11:35–13:35</td><td>06:50–08:50</td><td>17:05–17:35</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-18">Fri 18</time></th><td>12:00–14:00</td><td>16:20–18:20</td><td>17:05–17:35</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-19">Sat 19</time></th><td>12:25–14:25</td><td>16:20–18:20</td><td>17:05–17:35</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-20">Sun 20</time></th><td>12:55–14:55</td><td>16:20–18:20</td><td>17:05–17:35</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-21">Mon 21</time></th><td>13:35–15:35</td><td>16:20–18:20</td><td>17:05–17:35</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-22">Tue 22</time></th><td>14:25–16:25</td><td>06:50–08:50</td><td>17:05–17:35</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-23">Wed 23</time></th><td class="peak">06:35–08:35<sup aria-label="Standout window">★</sup></td><td class="peak">15:55–17:55<sup aria-label="Standout window">★</sup></td><td>17:05–17:35</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-24">Thu 24</time></th><td class="peak">16:35–18:35<sup aria-label="Standout window">★</sup></td><td class="peak">07:10–09:10<sup aria-label="Standout window">★</sup></td><td>17:05–17:35</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-25">Fri 25</time></th><td>18:05–20:05</td><td>06:50–08:50</td><td>17:05–17:35</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-26">Sat 26</time></th><td>19:20–21:20</td><td>16:25–18:25</td><td>17:10–17:40</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-27">Sun 27</time></th><td>20:40–22:40</td><td>16:25–18:25</td><td>17:10–17:40</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-28">Mon 28</time></th><td>21:50–23:50</td><td>16:25–18:25</td><td>17:10–17:40</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-29">Tue 29</time></th><td>22:55–00:55<sup>+1</sup></td><td>16:25–18:25</td><td>17:10–17:40</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-30">Wed 30</time></th><td>16:25–18:25</td><td>06:55–08:55</td><td>17:10–17:40</td></tr>
+                <tr><th scope="row"><time datetime="2026-12-31">Thu 31</time></th><td>00:00–02:00</td><td>06:55–08:55</td><td>17:10–17:40</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="calendar-panel calendar-month" aria-labelledby="january">
+          <h3 id="january">January <span>2027</span></h3>
+          <table aria-labelledby="january" aria-describedby="calendar-key">
+            <thead>
+              <tr><th scope="col">Date</th><th scope="col">Best fishing</th><th scope="col">Backup</th><th scope="col">Boat squid</th></tr>
+            </thead>
+            <tbody>
+                <tr><th scope="row"><time datetime="2027-01-01">Fri 1</time></th><td>01:05–03:05</td><td>06:55–08:55</td><td>17:10–17:40</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-02">Sat 2</time></th><td>02:10–04:10</td><td>06:55–08:55</td><td>17:15–17:45</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-03">Sun 3</time></th><td>03:10–05:10</td><td>06:55–08:55</td><td>17:15–17:45</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-04">Mon 4</time></th><td>04:15–06:15</td><td>06:55–08:55</td><td>17:15–17:45</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-05">Tue 5</time></th><td>05:10–07:10</td><td>16:30–18:30</td><td>17:15–17:45</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-06">Wed 6</time></th><td>06:05–08:05</td><td>16:30–18:30</td><td>17:15–17:45</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-07">Thu 7</time></th><td>06:50–08:50</td><td>16:30–18:30</td><td>17:15–17:45</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-08">Fri 8</time></th><td>07:30–09:30</td><td>16:35–18:35</td><td>17:20–17:50</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-09">Sat 9</time></th><td>08:00–10:00</td><td>16:35–18:35</td><td>17:20–17:50</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-10">Sun 10</time></th><td>08:30–10:30</td><td>16:35–18:35</td><td>17:20–17:50</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-11">Mon 11</time></th><td>08:55–10:55</td><td>06:55–08:55</td><td>17:20–17:50</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-12">Tue 12</time></th><td>09:15–11:15</td><td>06:55–08:55</td><td>17:20–17:50</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-13">Wed 13</time></th><td>09:40–11:40</td><td>06:55–08:55</td><td>17:25–17:55</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-14">Thu 14</time></th><td>10:00–12:00</td><td>06:55–08:55</td><td>17:25–17:55</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-15">Fri 15</time></th><td>10:25–12:25</td><td>06:55–08:55</td><td>17:25–17:55</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-16">Sat 16</time></th><td>10:55–12:55</td><td>06:55–08:55</td><td>17:25–17:55</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-17">Sun 17</time></th><td>11:30–13:30</td><td>06:50–08:50</td><td>17:25–17:55</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-18">Mon 18</time></th><td>12:10–14:10</td><td>16:45–18:45</td><td>17:30–18:00</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-19">Tue 19</time></th><td>13:05–15:05</td><td>16:45–18:45</td><td>17:30–18:00</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-20">Wed 20</time></th><td>14:15–16:15</td><td>16:45–18:45</td><td>17:30–18:00</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-21">Thu 21</time></th><td class="peak">06:25–08:25<sup aria-label="Standout window">★</sup></td><td>16:45–18:45</td><td>17:30–18:00</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-22">Fri 22</time></th><td class="peak">06:50–08:50<sup aria-label="Standout window">★</sup></td><td class="peak">16:50–18:50<sup aria-label="Standout window">★</sup></td><td>17:35–18:05</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-23">Sat 23</time></th><td class="peak">07:10–09:10<sup aria-label="Standout window">★</sup></td><td>16:50–18:50</td><td>17:35–18:05</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-24">Sun 24</time></th><td>19:25–21:25</td><td>16:50–18:50</td><td>17:35–18:05</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-25">Mon 25</time></th><td>20:35–22:35</td><td>16:50–18:50</td><td>17:35–18:05</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-26">Tue 26</time></th><td>21:45–23:45</td><td>16:50–18:50</td><td>17:35–18:05</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-27">Wed 27</time></th><td>22:55–00:55<sup>+1</sup></td><td>16:55–18:55</td><td>17:40–18:10</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-28">Thu 28</time></th><td>16:55–18:55</td><td>06:45–08:45</td><td>17:40–18:10</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-29">Fri 29</time></th><td>00:00–02:00</td><td>06:45–08:45</td><td>17:40–18:10</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-30">Sat 30</time></th><td>01:05–03:05</td><td>06:45–08:45</td><td>17:40–18:10</td></tr>
+                <tr><th scope="row"><time datetime="2027-01-31">Sun 31</time></th><td>02:05–04:05</td><td>06:45–08:45</td><td>17:45–18:15</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+      </div>
     </section>
 
-    <p class="calendar-key" id="calendar-key">★ marks a close Sun–Moon alignment. +1 means the window ends the following day.</p>
-
-    <section class="calendar-month" aria-labelledby="december">
-      <h2 id="december">December 2026</h2>
-      <table aria-labelledby="december" aria-describedby="calendar-key">
-        <thead>
-          <tr><th scope="col">Date</th><th scope="col">Best fishing</th><th scope="col">Backup</th><th scope="col">Boat squid</th></tr>
-        </thead>
-        <tbody>
-            <tr><th scope="row"><time datetime="2026-12-03">Thu 3</time></th><td>01:05–03:05</td><td>06:35–08:35</td><td>17:00–17:30</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-04">Fri 4</time></th><td>02:10–04:10</td><td>06:40–08:40</td><td>17:00–17:30</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-05">Sat 5</time></th><td>03:10–05:10</td><td>06:40–08:40</td><td>17:00–17:30</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-06">Sun 6</time></th><td>04:15–06:15</td><td>06:40–08:40</td><td>17:00–17:30</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-07">Mon 7</time></th><td>05:20–07:20</td><td>16:15–18:15</td><td>17:00–17:30</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-08">Tue 8</time></th><td>06:20–08:20</td><td>16:15–18:15</td><td>17:00–17:30</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-09">Wed 9</time></th><td>07:15–09:15</td><td>16:15–18:15</td><td>17:00–17:30</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-10">Thu 10</time></th><td>08:05–10:05</td><td>16:15–18:15</td><td>17:00–17:30</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-11">Fri 11</time></th><td>08:50–10:50</td><td>06:45–08:45</td><td>17:00–17:30</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-12">Sat 12</time></th><td>09:25–11:25</td><td>06:45–08:45</td><td>17:00–17:30</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-13">Sun 13</time></th><td>10:00–12:00</td><td>06:45–08:45</td><td>17:00–17:30</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-14">Mon 14</time></th><td>10:25–12:25</td><td>06:45–08:45</td><td>17:00–17:30</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-15">Tue 15</time></th><td>10:50–12:50</td><td>06:45–08:45</td><td>17:05–17:35</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-16">Wed 16</time></th><td>11:10–13:10</td><td>06:50–08:50</td><td>17:05–17:35</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-17">Thu 17</time></th><td>11:35–13:35</td><td>06:50–08:50</td><td>17:05–17:35</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-18">Fri 18</time></th><td>12:00–14:00</td><td>16:20–18:20</td><td>17:05–17:35</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-19">Sat 19</time></th><td>12:25–14:25</td><td>16:20–18:20</td><td>17:05–17:35</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-20">Sun 20</time></th><td>12:55–14:55</td><td>16:20–18:20</td><td>17:05–17:35</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-21">Mon 21</time></th><td>13:35–15:35</td><td>16:20–18:20</td><td>17:05–17:35</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-22">Tue 22</time></th><td>14:25–16:25</td><td>06:50–08:50</td><td>17:05–17:35</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-23">Wed 23</time></th><td class="peak">06:35–08:35<sup aria-label="Standout window">★</sup></td><td class="peak">15:55–17:55<sup aria-label="Standout window">★</sup></td><td>17:05–17:35</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-24">Thu 24</time></th><td class="peak">16:35–18:35<sup aria-label="Standout window">★</sup></td><td class="peak">07:10–09:10<sup aria-label="Standout window">★</sup></td><td>17:05–17:35</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-25">Fri 25</time></th><td>18:05–20:05</td><td>06:50–08:50</td><td>17:05–17:35</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-26">Sat 26</time></th><td>19:20–21:20</td><td>16:25–18:25</td><td>17:10–17:40</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-27">Sun 27</time></th><td>20:40–22:40</td><td>16:25–18:25</td><td>17:10–17:40</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-28">Mon 28</time></th><td>21:50–23:50</td><td>16:25–18:25</td><td>17:10–17:40</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-29">Tue 29</time></th><td>22:55–00:55<sup>+1</sup></td><td>16:25–18:25</td><td>17:10–17:40</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-30">Wed 30</time></th><td>16:25–18:25</td><td>06:55–08:55</td><td>17:10–17:40</td></tr>
-            <tr><th scope="row"><time datetime="2026-12-31">Thu 31</time></th><td>00:00–02:00</td><td>06:55–08:55</td><td>17:10–17:40</td></tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section class="calendar-month" aria-labelledby="january">
-      <h2 id="january">January 2027</h2>
-      <table aria-labelledby="january" aria-describedby="calendar-key">
-        <thead>
-          <tr><th scope="col">Date</th><th scope="col">Best fishing</th><th scope="col">Backup</th><th scope="col">Boat squid</th></tr>
-        </thead>
-        <tbody>
-            <tr><th scope="row"><time datetime="2027-01-01">Fri 1</time></th><td>01:05–03:05</td><td>06:55–08:55</td><td>17:10–17:40</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-02">Sat 2</time></th><td>02:10–04:10</td><td>06:55–08:55</td><td>17:15–17:45</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-03">Sun 3</time></th><td>03:10–05:10</td><td>06:55–08:55</td><td>17:15–17:45</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-04">Mon 4</time></th><td>04:15–06:15</td><td>06:55–08:55</td><td>17:15–17:45</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-05">Tue 5</time></th><td>05:10–07:10</td><td>16:30–18:30</td><td>17:15–17:45</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-06">Wed 6</time></th><td>06:05–08:05</td><td>16:30–18:30</td><td>17:15–17:45</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-07">Thu 7</time></th><td>06:50–08:50</td><td>16:30–18:30</td><td>17:15–17:45</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-08">Fri 8</time></th><td>07:30–09:30</td><td>16:35–18:35</td><td>17:20–17:50</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-09">Sat 9</time></th><td>08:00–10:00</td><td>16:35–18:35</td><td>17:20–17:50</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-10">Sun 10</time></th><td>08:30–10:30</td><td>16:35–18:35</td><td>17:20–17:50</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-11">Mon 11</time></th><td>08:55–10:55</td><td>06:55–08:55</td><td>17:20–17:50</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-12">Tue 12</time></th><td>09:15–11:15</td><td>06:55–08:55</td><td>17:20–17:50</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-13">Wed 13</time></th><td>09:40–11:40</td><td>06:55–08:55</td><td>17:25–17:55</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-14">Thu 14</time></th><td>10:00–12:00</td><td>06:55–08:55</td><td>17:25–17:55</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-15">Fri 15</time></th><td>10:25–12:25</td><td>06:55–08:55</td><td>17:25–17:55</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-16">Sat 16</time></th><td>10:55–12:55</td><td>06:55–08:55</td><td>17:25–17:55</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-17">Sun 17</time></th><td>11:30–13:30</td><td>06:50–08:50</td><td>17:25–17:55</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-18">Mon 18</time></th><td>12:10–14:10</td><td>16:45–18:45</td><td>17:30–18:00</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-19">Tue 19</time></th><td>13:05–15:05</td><td>16:45–18:45</td><td>17:30–18:00</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-20">Wed 20</time></th><td>14:15–16:15</td><td>16:45–18:45</td><td>17:30–18:00</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-21">Thu 21</time></th><td class="peak">06:25–08:25<sup aria-label="Standout window">★</sup></td><td>16:45–18:45</td><td>17:30–18:00</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-22">Fri 22</time></th><td class="peak">06:50–08:50<sup aria-label="Standout window">★</sup></td><td class="peak">16:50–18:50<sup aria-label="Standout window">★</sup></td><td>17:35–18:05</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-23">Sat 23</time></th><td class="peak">07:10–09:10<sup aria-label="Standout window">★</sup></td><td>16:50–18:50</td><td>17:35–18:05</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-24">Sun 24</time></th><td>19:25–21:25</td><td>16:50–18:50</td><td>17:35–18:05</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-25">Mon 25</time></th><td>20:35–22:35</td><td>16:50–18:50</td><td>17:35–18:05</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-26">Tue 26</time></th><td>21:45–23:45</td><td>16:50–18:50</td><td>17:35–18:05</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-27">Wed 27</time></th><td>22:55–00:55<sup>+1</sup></td><td>16:55–18:55</td><td>17:40–18:10</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-28">Thu 28</time></th><td>16:55–18:55</td><td>06:45–08:45</td><td>17:40–18:10</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-29">Fri 29</time></th><td>00:00–02:00</td><td>06:45–08:45</td><td>17:40–18:10</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-30">Sat 30</time></th><td>01:05–03:05</td><td>06:45–08:45</td><td>17:40–18:10</td></tr>
-            <tr><th scope="row"><time datetime="2027-01-31">Sun 31</time></th><td>02:05–04:05</td><td>06:45–08:45</td><td>17:45–18:15</td></tr>
-        </tbody>
-      </table>
-    </section>
-
-    <p class="calendar-source"><a class="text-link" href="https://appofasi.gr/articles/428">Read the Ithaka fishing article in Greek <span aria-hidden="true">↗</span></a></p>
+    <footer class="calendar-footer">
+      <a class="text-link" href="https://appofasi.gr/articles/428">Read the Ithaka fishing article in Greek <span aria-hidden="true">↗</span></a>
+      <a href="https://commons.wikimedia.org/wiki/File:Ithaki-vathi-1.JPG">Vathy photograph by Saltmarsh (CC0)</a>
+    </footer>
   </main>
 </body>
 </html>
