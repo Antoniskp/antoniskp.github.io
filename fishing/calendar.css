@@ -279,12 +279,17 @@ body {
   border-top: 1px solid var(--panel-line);
 }
 
+.fishing-gear { margin: 24px 0 0; }
+.fishing-gear figcaption { margin-bottom: 10px; }
+
+.fishing-gear figcaption,
 .outing-photos figcaption {
   grid-column: 1 / -1;
   font-size: .875rem;
   font-weight: 700;
 }
 
+.fishing-gear img,
 .outing-photos img {
   display: block;
   width: 100%;
