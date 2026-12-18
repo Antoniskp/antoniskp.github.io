@@ -1,0 +1,46 @@
+figure a[aria-haspopup="dialog"] { display: block; cursor: zoom-in; }
+.calendar-photo > a { position: absolute; inset: 0; }
+.calendar-photo figcaption, .hero-photo figcaption { pointer-events: none; }
+html:has(.photo-viewer[open]) { overflow: hidden; }
+
+.photo-viewer {
+  margin: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  max-width: none;
+  max-height: none;
+}
+.photo-viewer::backdrop {
+  background: rgb(5 16 22 / 90%);
+  backdrop-filter: blur(6px);
+}
+.photo-viewer img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 94vw;
+  max-height: 88vh;
+  max-height: 88dvh;
+  border-radius: 12px;
+}
+.photo-viewer button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid #ffffff80;
+  border-radius: 50%;
+  background: #0a1a22de;
+  color: white;
+  font: 32px/1 Arial, sans-serif;
+  cursor: pointer;
+}
+.photo-viewer button:hover { background: #143e45; }
+.photo-viewer button:focus-visible { outline: 3px solid white; outline-offset: 2px; }
+@media (prefers-reduced-motion: no-preference) {
+  .photo-viewer[open] { animation: photo-open .16s ease-out; }
+  @keyframes photo-open { from { opacity: 0; transform: scale(.97); } }
+}
