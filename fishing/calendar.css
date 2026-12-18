@@ -270,6 +270,28 @@ body {
 .calendar-log th:last-child, .calendar-log td:last-child { text-align: right; }
 .calendar-log tbody td:last-child { color: #2f634f; font-weight: 700; }
 
+.outing-photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0;
+  padding: 16px;
+  border-top: 1px solid var(--panel-line);
+}
+
+.outing-photos figcaption {
+  grid-column: 1 / -1;
+  font-size: .875rem;
+  font-weight: 700;
+}
+
+.outing-photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
 .calendar-footer {
   display: flex;
   flex-wrap: wrap;
