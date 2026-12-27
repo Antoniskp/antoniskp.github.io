@@ -267,6 +267,7 @@ body {
 .calendar tbody tr:last-child > :last-child { border-bottom-right-radius: calc(var(--panel-radius) - 1px); }
 .calendar .peak { background: #e4edcf; color: #304722; font-weight: 700; }
 .calendar sup { margin-left: 2px; font-size: .72em; line-height: 0; }
+.calendar-log tbody td:nth-child(3) { white-space: normal; overflow-wrap: anywhere; }
 .calendar-log th:last-child, .calendar-log td:last-child { text-align: right; }
 .calendar-log tbody td:last-child { color: #2f634f; font-weight: 700; }
 
