@@ -223,6 +223,35 @@ body {
 }
 
 .calendar-key span { color: #527b35; }
+
+.calendar-method {
+  margin-bottom: 20px;
+  padding: 14px 18px;
+  background: var(--panel);
+  border: 1px solid var(--panel-line);
+  border-radius: 14px;
+  color: var(--coast);
+}
+
+.calendar-method summary { cursor: pointer; font-weight: 700; }
+.calendar-method p { max-width: 76ch; margin: 12px 0 0; line-height: 1.55; }
+.calendar-panel-heading .moon-key { margin-top: 8px; font-size: .8125rem; }
+.calendar-log time { white-space: nowrap; }
+.catch-moon {
+  display: inline-flex;
+  gap: 3px;
+  align-items: center;
+  vertical-align: middle;
+  color: var(--coast);
+  font-size: 1rem;
+}
+.catch-moon svg { width: 18px; height: 18px; fill: currentColor; }
+.catch-moon path { fill: #ffdf86; }
+
+@media (max-width: 900px) {
+  .catch-moon { display: flex; margin-top: 3px; }
+}
+
 .calendar-month-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
 
 .calendar-month h3 {
